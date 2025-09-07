@@ -105,9 +105,10 @@ footer ul {
     list-style: none;
 }
 
-/**margin para la palabra Redes en el footer*/
-.footer-redes{
-    margin-left: 1.8rem;
+
+
+.icon-link{
+    margin-right: 1.8rem;
 }
 
 /**color de fondo de la navbar*/
