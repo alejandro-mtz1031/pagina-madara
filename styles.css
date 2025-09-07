@@ -1,0 +1,116 @@
+/* *Tipografía del título */
+.titulo-madara {
+    font-family: 'Quintessential', serif;
+    font-weight: 400;
+    font-style: normal;
+    color: var(--color-botones-hover);
+}
+
+/**Color subtitulo abajo del título*/
+.lead{
+    color: #64040F; 
+}
+
+/**Color fondo de la página*/
+body{
+    background-color: black;
+}
+
+/* *Posición del acordeón central */
+#accordionExample {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+}
+
+/**Variables de colores*/
+:root{
+    --color-botones-hover: #6A040F;
+    --color-botones-shadow: #9D0208; 
+    --color-botones-notFocus: #9D0208; 
+    --color-titulos: #370617;
+}
+
+/* *Efecto de luz del botón central */
+.btn-danger:hover {
+    background-color: var(--color-botones-hover);
+    transition: all 0.5s ease;
+    color:aliceblue;
+    box-shadow: 0 0 15px 1px var(--color-botones-shadow); 
+}
+
+/* *Estilos del boton central */
+.middleButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+    margin-bottom: 30px;
+}
+
+/**Efectos del acordeón */
+.accordion-button:hover{
+    background-color: var(--color-botones-hover);
+    box-shadow: 0 0 15px 1px var(--color-botones-shadow);
+    color: white
+}
+
+/**Color acordeon mientras das clic*/
+.accordion-button:active{
+    background-color: var(--color-botones-hover);
+    box-shadow: none;
+    color: white;
+}
+
+/**Color acordeon seleccionado y mueves el mouse*/
+.accordion-button:focus{
+    background-color: var(--color-botones-notFocus);
+    box-shadow: none;
+    color: white;
+}
+
+/**Color acordeon abierto y das clic en otro lado*/
+.accordion-button:not(.collapsed){
+    background-color: var(--color-botones-notFocus);
+    box-shadow:none;
+    color: white;
+}
+
+/**Botón acordeon inactivo al entrar a la página*/
+.accordion-button{
+    background-color: #212529;
+    color:white;
+}
+
+/**Color del cuerpo del acordeon*/
+.accordion-body{
+    background-color: #343a40;
+    color: white;
+}
+
+/**Color de los bordes el acordeon*/
+.accordion-item{
+    border: #495057;
+}
+
+/**Estilos del footer*/
+footer{
+    background: black;
+    color: white;
+    padding: 5rem;
+
+}
+
+/**Bloque para quitar bullets de la lista del footer*/
+footer ul {
+    list-style: none;
+}
+
+/**margin para la palabra Redes en el footer*/
+.footer-redes{
+    margin-left: 1.8rem;
+}
+
+/**color de fondo de la navbar*/
+.navbar{
+    background-color: #111315;
+}
